@@ -1,0 +1,181 @@
+split,sample_idx,regime,true_phases,clean_rf_pred,converged_rf_pred,clean_rf_exact_match,converged_rf_exact_match,converged_false_positives,converged_false_negatives,comp_sum_wt,non_las_wt,T_nucleation,T_crystal
+test_151,473,Dataset_B,Li2Si2O5(LD),Li2Si2O5(LD),Li2Si2O5(LD),True,True,,,99.93331171427164,0.0,0.0,0.0
+test_151,357,Dataset_A,β-quartz s.s.,β-quartz s.s.,β-quartz s.s.,True,True,,,100.0,11.5,750.0,1050.0
+test_151,133,Dataset_A,Li2Si2O5(LD); Petalite; Li2SiO3(LM),Li2Si2O5(LD); Petalite; Li2SiO3(LM),Li2Si2O5(LD); Petalite; Li2SiO3(LM),True,True,,,100.00000000000001,9.638203272273609,570.0,725.0
+test_151,250,Dataset_A,Li2Si2O5(LD); LiAlSi2O6,Li2Si2O5(LD); LiAlSi2O6,Li2Si2O5(LD); LiAlSi2O6,True,True,,,100.0,13.0,630.0,770.0
+test_151,299,Dataset_A,Li2Si2O5(LD); Petalite,Li2Si2O5(LD); Petalite,Li2Si2O5(LD); Petalite,True,True,,,100.0,8.77912208779122,560.0,720.0
+test_151,715,Dataset_B,β-spodumene,β-spodumene,β-spodumene,True,True,,,99.93331039633169,0.0,0.0,0.0
+test_151,336,Dataset_A,β-quartz s.s.; β-spodumene,β-quartz s.s.; β-spodumene,β-quartz s.s.; β-spodumene,True,True,,,100.00000000000003,13.840000000000003,750.0,860.0
+test_151,155,Dataset_A,Li2SiO3(LM),Li2SiO3(LM),Li2SiO3(LM),True,True,,,100.0,22.07792207792207,560.0,750.0
+test_151,529,Dataset_B,Li2SiO3(LM),Li2SiO3(LM),Li2SiO3(LM),True,True,,,99.93331161073452,0.0,0.0,0.0
+test_151,737,Dataset_B,β-spodumene,β-spodumene,β-spodumene,True,True,,,99.93330932717217,0.0,0.0,0.0
+test_151,97,Dataset_A,β-quartz s.s.,β-quartz s.s.,β-quartz s.s.,True,True,,,100.00000000000001,14.160333583369916,640.0,870.0
+test_151,306,Dataset_A,β-spodumene,β-spodumene,β-spodumene,True,True,,,100.0,10.965,730.0,1030.0
+test_151,281,Dataset_A,Li2Si2O5(LD); Petalite,Li2Si2O5(LD); Petalite,Li2Si2O5(LD); Petalite,True,True,,,100.0,8.959999999999999,550.0,690.0
+test_151,747,Dataset_B,β-spodumene,β-spodumene,β-spodumene,True,True,,,99.93330887683157,0.0,0.0,0.0
+test_151,211,Dataset_A,Li2Si2O5(LD); Petalite,Li2Si2O5(LD); LiAlSi2O6,Li2Si2O5(LD); LiAlSi2O6,False,False,LiAlSi2O6,Petalite,100.0,12.0,660.0,830.0
+test_151,266,Dataset_A,β-spodumene,β-spodumene,β-spodumene,True,True,,,100.0,11.81818181818182,751.0,884.0
+test_151,39,Dataset_A,β-quartz s.s.; β-spodumene,β-spodumene,β-spodumene,False,False,,β-quartz s.s.,100.00000000000003,13.695202154159348,780.0,1160.0
+test_151,247,Dataset_A,β-spodumene,β-spodumene,β-spodumene,True,True,,,100.0,35.35353535353536,650.0,790.0
+test_151,362,Dataset_A,β-quartz s.s.,β-quartz s.s.,β-quartz s.s.,True,True,,,100.0,11.5,750.0,900.0
+test_151,539,Dataset_B,Li2SiO3(LM),Li2SiO3(LM),Li2SiO3(LM),True,True,,,99.93331127848155,0.0,0.0,0.0
+test_151,738,Dataset_B,β-spodumene,β-spodumene,β-spodumene,True,True,,,99.93330922247178,0.0,0.0,0.0
+test_151,500,Dataset_B,Li4SiO4,Li4SiO4,Li4SiO4,True,True,,,99.93331159028138,0.0,0.0,0.0
+test_151,423,Dataset_A,β-quartz s.s.,β-quartz s.s.,β-quartz s.s.,True,True,,,99.99999999999999,8.32006887507383,750.0,800.0
+test_151,319,Dataset_A,β-spodumene,β-spodumene,β-spodumene,True,True,,,100.0,9.715,750.0,1065.0
+test_151,66,Dataset_A,β-quartz s.s.; β-spodumene,β-quartz s.s.; β-spodumene,β-quartz s.s.; β-spodumene,True,True,,,100.0,10.704211502283066,780.0,1100.0
+test_151,709,Dataset_B,β-spodumene,Li2SiO3(LM),Li2SiO3(LM),False,False,Li2SiO3(LM),β-spodumene,99.93331142018322,0.0,0.0,0.0
+test_151,248,Dataset_A,β-spodumene,β-quartz s.s.,β-quartz s.s.,False,False,β-quartz s.s.,β-spodumene,100.00000000000001,0.71,850.0,950.0
+test_151,328,Dataset_A,β-spodumene,β-spodumene,β-spodumene,True,True,,,100.0,9.433,750.0,1075.0
+test_151,218,Dataset_A,β-quartz s.s.,β-quartz s.s.,β-quartz s.s.,True,True,,,100.0,12.5,700.0,745.0
+test_151,220,Dataset_A,β-quartz s.s.,β-quartz s.s.,β-quartz s.s.,True,True,,,100.0,13.5,700.0,740.0
+test_151,352,Dataset_A,β-quartz s.s.,β-quartz s.s.,β-quartz s.s.,True,True,,,99.99999999999999,10.229102291022908,750.0,910.0
+test_151,718,Dataset_B,β-spodumene,β-spodumene,β-spodumene,True,True,,,99.93331083637608,0.0,0.0,0.0
+test_151,453,Dataset_B,Cristobalite,Cristobalite,Cristobalite,True,True,,,99.93331174299416,0.0,0.0,0.0
+test_151,342,Dataset_A,β-spodumene,β-spodumene,β-spodumene,True,True,,,100.00000000000001,9.98,500.0,1100.0
+test_151,369,Dataset_A,β-quartz s.s.; β-spodumene,β-quartz s.s.; β-spodumene,β-quartz s.s.; β-spodumene,True,True,,,100.0,11.5,750.0,1050.0
+test_151,78,Dataset_A,β-spodumene,β-spodumene,β-spodumene,True,True,,,100.00000000000001,6.370738376983039,750.0,800.0
+test_151,210,Dataset_A,Li2Si2O5(LD); Petalite,Li2Si2O5(LD); LiAlSi2O6,Li2Si2O5(LD); LiAlSi2O6,False,False,LiAlSi2O6,Petalite,100.0,12.0,660.0,730.0
+test_151,433,Dataset_A,β-quartz s.s.; Keatite,β-quartz s.s.; Keatite,β-quartz s.s.,True,False,,Keatite,99.99999999999999,6.373140329714515,760.0,905.0
+test_151,81,Dataset_A,None,β-spodumene,β-spodumene,False,False,β-spodumene,,100.0,13.251759987404082,400.0,1000.0
+test_151,728,Dataset_B,β-spodumene,β-spodumene,β-spodumene,True,True,,,99.93330988819929,0.0,0.0,0.0
+test_151,77,Dataset_A,β-quartz s.s.; β-spodumene,β-quartz s.s.; β-spodumene,β-quartz s.s.; β-spodumene,True,True,,,99.99999999999999,14.082858994823233,780.0,1100.0
+test_151,621,Dataset_B,Tridymite,Tridymite,Tridymite,True,True,,,99.9333116235997,0.0,0.0,0.0
+test_151,33,Dataset_A,β-quartz s.s.; β-spodumene,β-spodumene,β-spodumene,False,False,,β-quartz s.s.,100.00000000000003,15.602699799909074,780.0,1160.0
+test_151,120,Dataset_A,None,None,None,True,True,,,100.00000000000001,33.07191291188348,700.0,840.0
+test_151,428,Dataset_A,β-quartz s.s.,β-quartz s.s.,β-quartz s.s.,True,True,,,100.00000000000001,8.931314461268379,750.0,800.0
+test_151,571,Dataset_B,Li2SiO3(LM),Li2SiO3(LM),Li2SiO3(LM),True,True,,,99.93331135564007,0.0,0.0,0.0
+test_151,507,Dataset_B,Li2SiO3(LM),Li2SiO3(LM),Li2SiO3(LM),True,True,,,99.93331138600118,0.0,0.0,0.0
+test_151,650,Dataset_B,Tridymite,Tridymite,Tridymite,True,True,,,99.9333115038841,0.0,0.0,0.0
+test_151,395,Dataset_A,β-quartz s.s.,β-quartz s.s.,β-quartz s.s.,True,True,,,99.99999999999997,11.303391017305188,790.0,903.0
+test_151,578,Dataset_B,Mullite,Mullite,Mullite,True,True,,,99.93330539796632,0.0,0.0,0.0
+test_151,10,Dataset_A,Li2Si2O5(LD); Petalite,Li2Si2O5(LD); Petalite,Li2Si2O5(LD); Petalite,True,True,,,100.0,6.991268156495042,570.0,755.0
+test_151,501,Dataset_B,Li4SiO4,Li4SiO4,Li4SiO4,True,True,,,99.93331171969473,0.0,0.0,0.0
+test_151,368,Dataset_A,β-quartz s.s.; β-spodumene,β-quartz s.s.; β-spodumene,β-quartz s.s.,True,False,,β-spodumene,100.0,11.5,750.0,1000.0
+test_151,324,Dataset_A,β-spodumene,β-spodumene,β-spodumene,True,True,,,99.99999999999999,9.408999999999999,750.0,1100.0
+test_151,468,Dataset_B,Cristobalite,Cristobalite,Cristobalite,True,True,,,99.93331142895082,0.0,0.0,0.0
+test_151,109,Dataset_A,Petalite,Petalite,Petalite,True,True,,,100.0,16.50787973306917,600.0,790.0
+test_151,486,Dataset_B,Li4SiO4,Li4SiO4,Li4SiO4,True,True,,,99.93331152277577,0.0,0.0,0.0
+test_151,76,Dataset_A,β-quartz s.s.; β-spodumene,β-quartz s.s.; β-spodumene,β-quartz s.s.; β-spodumene,True,True,,,100.0,14.5470193957111,780.0,1100.0
+test_151,729,Dataset_B,β-spodumene,β-spodumene,β-spodumene,True,True,,,99.93330987595495,0.0,0.0,0.0
+test_151,54,Dataset_A,β-quartz s.s.,β-quartz s.s.,β-quartz s.s.,True,True,,,100.00000000000001,16.989849774232667,780.0,900.0
+test_151,254,Dataset_A,β-quartz s.s.; β-spodumene,β-quartz s.s.,β-quartz s.s.,False,False,,β-spodumene,100.00000000000001,10.700000000000003,600.0,800.0
+test_151,204,Dataset_A,Li2Si2O5(LD),Li2Si2O5(LD),Li2Si2O5(LD),True,True,,,100.0,22.07792207792207,520.0,900.0
+test_151,717,Dataset_B,β-spodumene,β-spodumene,β-spodumene,True,True,,,99.93331064795701,0.0,0.0,0.0
+test_151,708,Dataset_B,β-spodumene,Li2SiO3(LM),Li2SiO3(LM),False,False,Li2SiO3(LM),β-spodumene,99.93331146777062,0.0,0.0,0.0
+test_151,259,Dataset_A,β-spodumene,β-spodumene,β-spodumene,True,True,,,100.0,18.5,675.0,800.0
+test_151,227,Dataset_A,β-quartz s.s.,β-quartz s.s.,β-quartz s.s.,True,True,,,100.0,15.5,700.0,745.0
+test_151,290,Dataset_A,Li2Si2O5(LD); Petalite,Li2Si2O5(LD); Petalite,Li2Si2O5(LD); Petalite,True,True,,,100.0,9.98,550.0,690.0
+test_151,65,Dataset_A,β-quartz s.s.; β-spodumene,β-spodumene,β-spodumene,False,False,,β-quartz s.s.,100.0,9.887917750741849,780.0,1100.0
+test_151,429,Dataset_A,β-quartz s.s.,β-quartz s.s.,β-quartz s.s.,True,True,,,99.99999999999999,8.212270979981028,750.0,800.0
+test_151,499,Dataset_B,Li4SiO4,Li4SiO4,Li4SiO4,True,True,,,99.93331146122979,0.0,0.0,0.0
+test_151,689,Dataset_B,β-spodumene,β-spodumene,β-spodumene,True,True,,,99.93331008716564,0.0,0.0,0.0
+test_151,440,Dataset_A,β-quartz s.s.,β-quartz s.s.,β-quartz s.s.,True,True,,,99.99999999999999,10.282753159799135,740.0,830.0
+test_151,260,Dataset_A,β-spodumene,β-spodumene,β-spodumene,True,True,,,100.0,18.5,675.0,850.0
+test_151,678,Dataset_B,β-spodumene,β-spodumene,β-spodumene,True,True,,,99.93331047577837,0.0,0.0,0.0
+test_151,467,Dataset_B,Cristobalite,Cristobalite,Cristobalite,True,True,,,99.93331140623106,0.0,0.0,0.0
+test_151,424,Dataset_A,β-quartz s.s.,β-quartz s.s.,β-quartz s.s.,True,True,,,100.0,8.383491402189263,750.0,800.0
+test_151,404,Dataset_A,β-quartz s.s.,β-quartz s.s.,β-quartz s.s.,True,True,,,99.99999999999999,12.222756025302266,775.0,900.0
+test_151,72,Dataset_A,β-quartz s.s.; β-spodumene,β-quartz s.s.; β-spodumene,β-quartz s.s.; β-spodumene,True,True,,,99.99999999999999,13.667196209764315,780.0,1100.0
+test_151,213,Dataset_A,β-quartz s.s.,β-quartz s.s.,β-quartz s.s.,True,True,,,100.0,11.5,700.0,730.0
+test_151,371,Dataset_A,Li2Si2O5(LD); Li2SiO3(LM),Li2Si2O5(LD); Li2SiO3(LM); LiAlSi2O6,Li2Si2O5(LD); Li2SiO3(LM); LiAlSi2O6,False,False,LiAlSi2O6,,100.00000000000003,15.480000000000004,550.0,820.0
+test_151,239,Dataset_A,β-quartz s.s.,β-quartz s.s.,β-quartz s.s.,True,True,,,100.00000000000001,10.411041104110412,868.0,919.0
+test_151,63,Dataset_A,β-spodumene,β-spodumene,β-spodumene,True,True,,,99.99999999999999,8.234002004796142,780.0,1100.0
+test_151,642,Dataset_B,Tridymite,Tridymite,Tridymite,True,True,,,99.93331175626173,0.0,0.0,0.0
+test_151,713,Dataset_B,β-spodumene,β-spodumene,β-spodumene,True,True,,,99.93331078938074,0.0,0.0,0.0
+test_151,49,Dataset_A,β-spodumene,β-spodumene,β-spodumene,True,True,,,99.99999999999997,15.650558003329705,780.0,1160.0
+test_151,355,Dataset_A,β-quartz s.s.,β-quartz s.s.,β-quartz s.s.,True,True,,,100.0,11.5,750.0,950.0
+test_151,606,Dataset_B,Mullite,Mullite,Mullite,True,True,,,99.93330960867084,0.0,0.0,0.0
+test_151,445,Dataset_A,KMK,KMK,KMK,True,True,,,99.99999999999997,7.961114814777962,750.0,840.0
+test_151,669,Dataset_B,β-spodumene,β-spodumene,β-spodumene,True,True,,,99.93331121333816,0.0,0.0,0.0
+test_151,7,Dataset_A,Li2Si2O5(LD); Petalite,Li2Si2O5(LD); Petalite,Li2Si2O5(LD); Petalite,True,True,,,100.0,6.991268156495042,580.0,750.0
+test_151,552,Dataset_B,Li2SiO3(LM),Li2SiO3(LM),Li2SiO3(LM),True,True,,,99.93331160632383,0.0,0.0,0.0
+test_151,23,Dataset_A,β-quartz s.s.,β-quartz s.s.,β-quartz s.s.,True,True,,,100.0,17.809375761843768,780.0,850.0
+test_151,613,Dataset_B,Mullite,Mullite,Mullite,True,True,,,99.93331082082418,0.0,0.0,0.0
+test_151,746,Dataset_B,β-spodumene,β-spodumene,β-spodumene,True,True,,,99.93330910340941,0.0,0.0,0.0
+test_151,101,Dataset_A,Li2Si2O5(LD); Petalite,Li2Si2O5(LD); Petalite,Li2Si2O5(LD); Petalite,True,True,,,99.99999999999999,9.448107683897735,580.0,730.0
+test_151,333,Dataset_A,β-quartz s.s.; β-spodumene,β-quartz s.s.,β-quartz s.s.,False,False,,β-spodumene,100.0,11.97,750.0,860.0
+test_151,494,Dataset_B,Li4SiO4,Li4SiO4,Li4SiO4,True,True,,,99.93331150478548,0.0,0.0,0.0
+test_151,286,Dataset_A,Li2Si2O5(LD); Petalite,Li2Si2O5(LD); Petalite,Li2Si2O5(LD); Petalite,True,True,,,100.00000000000001,8.620000000000001,550.0,690.0
+test_151,118,Dataset_A,None,None,None,True,True,,,100.0,33.47369354195293,700.0,840.0
+test_151,174,Dataset_A,Li2Si2O5(LD); Li2SiO3(LM),Li2Si2O5(LD); Li2SiO3(LM),Li2Si2O5(LD); Li2SiO3(LM),True,True,,,100.0,22.07792207792207,560.0,800.0
+test_151,86,Dataset_A,β-spodumene,β-spodumene,β-spodumene,True,True,,,100.0,12.538461301850193,400.0,1000.0
+test_151,514,Dataset_B,Li2SiO3(LM),Li2SiO3(LM),Li2SiO3(LM),True,True,,,99.93331114002953,0.0,0.0,0.0
+test_151,2,Dataset_A,Li2Si2O5(LD); Petalite,Li2Si2O5(LD); Petalite,Li2Si2O5(LD); Petalite,True,True,,,100.0,6.991268156495042,580.0,730.0
+test_151,534,Dataset_B,Li2SiO3(LM),Li2SiO3(LM),Li2SiO3(LM),True,True,,,99.93331169346807,0.0,0.0,0.0
+test_151,158,Dataset_A,Li2SiO3(LM),Li2SiO3(LM),Li2SiO3(LM),True,True,,,100.0,22.07792207792207,520.0,775.0
+test_151,30,Dataset_A,β-spodumene,β-quartz s.s.; β-spodumene,β-spodumene,False,True,,,99.99999999999999,14.805123106009837,780.0,1160.0
+test_151,623,Dataset_B,Tridymite,Tridymite,Tridymite,True,True,,,99.93331147577985,0.0,0.0,0.0
+test_151,697,Dataset_B,β-spodumene,β-spodumene,β-spodumene,True,True,,,99.93331072182082,0.0,0.0,0.0
+test_151,588,Dataset_B,Mullite,Mullite,Mullite,True,True,,,99.93330752338264,0.0,0.0,0.0
+test_151,164,Dataset_A,Li2Si2O5(LD); Li2SiO3(LM),Li2Si2O5(LD); Li2SiO3(LM),Li2Si2O5(LD); Li2SiO3(LM),True,True,,,100.0,22.07792207792207,580.0,750.0
+test_151,656,Dataset_B,Tridymite,Tridymite,Tridymite,True,True,,,99.93331146716393,0.0,0.0,0.0
+test_151,420,Dataset_A,β-quartz s.s.,β-quartz s.s.,β-quartz s.s.,True,True,,,99.99999999999999,8.340421273827987,750.0,800.0
+test_151,181,Dataset_A,Li2Si2O5(LD),Li2Si2O5(LD),Li2Si2O5(LD),True,True,,,100.0,22.07792207792207,540.0,825.0
+test_151,604,Dataset_B,Mullite,Mullite,Mullite,True,True,,,99.93330838748032,0.0,0.0,0.0
+test_151,615,Dataset_B,Mullite,Mullite,Mullite,True,True,,,99.93331053533771,0.0,0.0,0.0
+test_151,630,Dataset_B,Tridymite,Tridymite,Tridymite,True,True,,,99.93331144598065,0.0,0.0,0.0
+test_151,557,Dataset_B,Li2SiO3(LM),Li2SiO3(LM),Li2SiO3(LM),True,True,,,99.9333116440755,0.0,0.0,0.0
+test_151,300,Dataset_A,β-quartz s.s.,β-quartz s.s.,β-quartz s.s.,True,True,,,100.0,8.06,780.0,870.0
+test_151,683,Dataset_B,β-spodumene,β-spodumene,β-spodumene,True,True,,,99.93330993735992,0.0,0.0,0.0
+test_151,84,Dataset_A,β-spodumene,β-spodumene,β-spodumene,True,True,,,100.0,12.458078397177616,400.0,1000.0
+test_151,405,Dataset_A,β-quartz s.s.,β-quartz s.s.,β-quartz s.s.,True,True,,,100.0,10.270389228445389,775.0,900.0
+test_151,79,Dataset_A,β-spodumene; LiAlSi3O8,β-spodumene,β-spodumene,False,False,,LiAlSi3O8,100.00000000000001,6.370738376983039,750.0,900.0
+test_151,619,Dataset_B,Tridymite,Tridymite,Tridymite,True,True,,,99.93331175973354,0.0,0.0,0.0
+test_151,302,Dataset_A,β-quartz s.s.,β-quartz s.s.,β-quartz s.s.,True,True,,,100.0,8.8,780.0,870.0
+test_151,651,Dataset_B,Tridymite,Tridymite,Tridymite,True,True,,,99.93331147251759,0.0,0.0,0.0
+test_151,196,Dataset_A,Li2Si2O5(LD),Li2Si2O5(LD),Li2Si2O5(LD),True,True,,,100.0,22.07792207792207,520.0,875.0
+test_151,31,Dataset_A,β-quartz s.s.; β-spodumene,β-spodumene,β-spodumene,False,False,,β-quartz s.s.,100.0,20.164218611477793,780.0,1160.0
+test_151,583,Dataset_B,Mullite,Mullite,Mullite,True,True,,,99.9333076471855,0.0,0.0,0.0
+test_151,265,Dataset_A,β-quartz s.s.,β-quartz s.s.,β-quartz s.s.,True,True,,,100.0,14.36,600.0,840.0
+test_151,674,Dataset_B,β-spodumene,β-spodumene,β-spodumene,True,True,,,99.93331095349507,0.0,0.0,0.0
+test_151,234,Dataset_A,β-spodumene,β-quartz s.s.,β-quartz s.s.,False,False,β-quartz s.s.,β-spodumene,99.99999999999999,7.457322551662174,800.0,1125.0
+test_151,55,Dataset_A,β-quartz s.s.,β-quartz s.s.,β-quartz s.s.,True,True,,,100.00000000000004,12.578977567361154,780.0,900.0
+test_151,212,Dataset_A,Li2Si2O5(LD); Petalite,Li2Si2O5(LD); LiAlSi2O6,Li2Si2O5(LD),False,False,,Petalite,100.0,10.0,710.0,870.0
+test_151,335,Dataset_A,β-quartz s.s.,β-quartz s.s.; β-spodumene,β-quartz s.s.; β-spodumene,False,False,β-spodumene,,100.00000000000003,13.830000000000002,750.0,860.0
+test_151,519,Dataset_B,Li2SiO3(LM),Li2SiO3(LM),Li2SiO3(LM),True,True,,,99.93331107148478,0.0,0.0,0.0
+test_151,361,Dataset_A,β-quartz s.s.; β-spodumene,β-quartz s.s.,β-quartz s.s.,False,False,,β-spodumene,100.0,11.5,750.0,1050.0
+test_151,215,Dataset_A,β-quartz s.s.,β-quartz s.s.,β-quartz s.s.,True,True,,,100.0,11.5,700.0,745.0
+test_151,329,Dataset_A,β-spodumene,β-spodumene,β-spodumene,True,True,,,99.99999999999999,9.257,750.0,1050.0
+test_151,60,Dataset_A,Li2Si2O5(LD); Petalite; Li2SiO3(LM); Keatite,Li2Si2O5(LD); Petalite,Li2Si2O5(LD); Petalite,False,False,,Li2SiO3(LM); Keatite,100.0,6.991268156495042,600.0,725.0
+test_151,477,Dataset_B,Li2Si2O5(LD),Li2Si2O5(LD),Li2Si2O5(LD),True,True,,,99.93331143105993,0.0,0.0,0.0
+test_151,381,Dataset_A,β-quartz s.s.,β-quartz s.s.,β-quartz s.s.,True,True,,,99.99999999999997,8.308738932519631,735.0,892.0
+test_151,165,Dataset_A,Li2Si2O5(LD); Li2SiO3(LM),Li2Si2O5(LD); Li2SiO3(LM),Li2Si2O5(LD); Li2SiO3(LM),True,True,,,100.0,22.07792207792207,600.0,750.0
+test_151,645,Dataset_B,Tridymite,Tridymite,Tridymite,True,True,,,99.93331173418812,0.0,0.0,0.0
+test_151,432,Dataset_A,β-quartz s.s.; Keatite,β-quartz s.s.,β-quartz s.s.; Keatite,False,True,,,99.99999999999999,7.3430436966348545,760.0,900.0
+test_151,148,Dataset_A,Li2SiO3(LM),Li2SiO3(LM),Li2SiO3(LM),True,True,,,100.0,22.07792207792207,520.0,725.0
+test_151,545,Dataset_B,Li2SiO3(LM),Li2SiO3(LM),Li2SiO3(LM),True,True,,,99.93331157455776,0.0,0.0,0.0
+test_151,90,Dataset_A,β-spodumene,β-spodumene,β-spodumene,True,True,,,100.00000000000003,12.251869980823079,400.0,1000.0
+test_151,394,Dataset_A,β-quartz s.s.,β-quartz s.s.,β-quartz s.s.,True,True,,,100.0,9.971287653691089,770.0,905.0
+test_151,711,Dataset_B,β-spodumene,β-spodumene,β-spodumene,True,True,,,99.93331118756764,0.0,0.0,0.0
+test_151,69,Dataset_A,β-quartz s.s.; β-spodumene,β-quartz s.s.; β-spodumene,β-quartz s.s.; β-spodumene,True,True,,,100.00000000000001,12.891337071125491,780.0,1100.0
+test_151,596,Dataset_B,Mullite,Mullite,Mullite,True,True,,,99.9333081541875,0.0,0.0,0.0
+gen_29,0,Gen_HT_present,β-quartz s.s.; β-spodumene,β-quartz s.s.; β-spodumene,β-quartz s.s.; β-spodumene,True,True,,,100.00000000000001,9.6,800.0,1200.0
+gen_29,1,Gen_HT_present,β-quartz s.s.,β-quartz s.s.,β-quartz s.s.,True,True,,,100.0,7.1,707.85,926.85
+gen_29,2,Gen_HT_present,β-quartz s.s.,β-quartz s.s.,β-quartz s.s.,True,True,,,100.00000000000001,8.1,750.0,800.0
+gen_29,3,Gen_HT_present,β-quartz s.s.; β-spodumene,β-quartz s.s.; β-spodumene,β-quartz s.s.; β-spodumene,True,True,,,99.99999999999999,7.1,800.0,1200.0
+gen_29,4,Gen_HT_present,β-spodumene,β-spodumene,β-spodumene,True,True,,,100.10999999999999,7.7,954.0,1022.0
+gen_29,5,Gen_HT_present,β-spodumene,β-spodumene,β-spodumene,True,True,,,99.99999999999999,7.499999999999999,900.0,1400.0
+gen_29,6,Gen_HT_present,β-quartz s.s.,β-quartz s.s.,β-quartz s.s.,True,True,,,100.0,6.0,750.0,800.0
+gen_29,7,Gen_HT_present,β-quartz s.s.,β-quartz s.s.,β-quartz s.s.,True,True,,,100.0,11.1,750.0,850.0
+gen_29,8,Gen_HT_present,β-quartz s.s.,β-quartz s.s.,β-quartz s.s.,True,True,,,100.0,10.55,690.0,852.0
+gen_29,9,Gen_HT_present,β-quartz s.s.,β-quartz s.s.,β-quartz s.s.,True,True,,,99.99999999999999,8.989999999999998,690.0,852.0
+gen_29,10,Gen_HT_present,β-quartz s.s.,β-quartz s.s.,β-quartz s.s.,True,True,,,100.00000000000001,7.7,750.0,800.0
+gen_29,11,Gen_HT_present,β-quartz s.s.,β-quartz s.s.,β-quartz s.s.,True,True,,,100.0,13.0,694.85,899.85
+gen_29,12,Gen_HT_present,β-quartz s.s.,β-quartz s.s.,β-quartz s.s.,True,True,,,100.0,15.3,700.0,750.0
+gen_29,13,Gen_HT_present,β-quartz s.s.,β-quartz s.s.,β-quartz s.s.,True,True,,,99.99999999999999,5.800000000000001,700.0,750.0
+gen_29,14,Gen_HT_missing,β-quartz s.s.; β-spodumene,None,None,False,False,,β-quartz s.s.; β-spodumene,100.0,16.7,0.0,0.0
+gen_29,15,Gen_HT_missing,Li2Si2O5(LD),Li2SiO3(LM),Li2SiO3(LM),False,False,Li2SiO3(LM),Li2Si2O5(LD),100.0,13.0,0.0,0.0
+gen_29,16,Gen_HT_missing,Li2SiO3(LM),Li2SiO3(LM),Li2SiO3(LM),True,True,,,100.0,23.0,0.0,0.0
+gen_29,17,Gen_HT_present,Li2Si2O5(LD),Li2Si2O5(LD),Li2Si2O5(LD),True,True,,,110.0,6.4,560.0,850.0
+gen_29,18,Gen_HT_present,Li2Si2O5(LD); Li2SiO3(LM),Li2Si2O5(LD),Li2Si2O5(LD),False,False,,Li2SiO3(LM),100.0,8.0,560.0,850.0
+gen_29,19,Gen_HT_present,Li2Si2O5(LD),Li2Si2O5(LD),Li2Si2O5(LD),True,True,,,100.0,6.64,650.0,850.0
+gen_29,20,Gen_HT_present,Li2Si2O5(LD),Li2Si2O5(LD),Li2Si2O5(LD),True,True,,,100.0,8.5,650.0,850.0
+gen_29,21,Gen_HT_present,Li2Si2O5(LD),Li2Si2O5(LD),Li2Si2O5(LD),True,True,,,100.0,9.35,650.0,850.0
+gen_29,22,Gen_HT_present,Li2Si2O5(LD),Li2Si2O5(LD),Li2Si2O5(LD),True,True,,,100.0,10.399999999999999,650.0,850.0
+gen_29,23,Gen_HT_present,β-quartz s.s.; Li2Si2O5(LD),None,None,False,False,,β-quartz s.s.; Li2Si2O5(LD),100.00999999999999,24.2,510.0,780.0
+gen_29,24,Gen_HT_present,Li2Si2O5(LD); Li2SiO3(LM),Li2Si2O5(LD); Li2SiO3(LM),Li2Si2O5(LD); Li2SiO3(LM),True,True,,,99.98999999999998,12.15,510.0,780.0
+gen_29,25,Gen_HT_present,Li2Si2O5(LD),Li2Si2O5(LD),Li2Si2O5(LD),True,True,,,100.01,8.55,748.0,848.0
+gen_29,26,Gen_HT_present,Li2Si2O5(LD),Li2Si2O5(LD),Li2Si2O5(LD),True,True,,,100.00000000000001,10.89,650.0,850.0
+gen_29,27,Gen_HT_missing,Li2SiO3(LM),Li2SiO3(LM),Li2SiO3(LM),True,True,,,100.0,24.0,0.0,0.0
+gen_29,28,Gen_HT_missing,Li2SiO3(LM),Li2SiO3(LM),Li2SiO3(LM),True,True,,,100.0,22.0,0.0,0.0

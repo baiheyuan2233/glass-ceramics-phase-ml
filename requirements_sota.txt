@@ -1,0 +1,43 @@
+# SOTA GPU & Tabular Foundation Model Dependencies (Milestone M3)
+# Verified on Windows x64, Python 3.13.14, NVIDIA GeForce RTX 5060 Laptop GPU (sm_120, CUDA 13.0)
+# Install PyTorch CUDA wheel via:
+#   pip install torch==2.9.1+cu130 --index-url https://download.pytorch.org/whl/cu130
+--extra-index-url https://download.pytorch.org/whl/cu130
+
+# PyTorch CUDA (Blackwell sm_120)
+torch==2.9.1+cu130
+
+# Tabular Foundation & Deep Tabular SOTA Packages
+tabpfn==10.5.0
+tabicl==2.2.1
+pytabkit==1.8.0
+
+# Transitive SOTA Runtime Pins (verified compatible with numpy 2.5.3 / sklearn 1.10.0)
+pytorch-lightning==2.6.6
+torchmetrics==1.9.0
+einops==0.8.2
+safetensors==0.8.0
+skrub==0.10.1
+pydantic==2.14.4
+pydantic-settings==2.16.4
+huggingface-hub==1.33.0
+lightning-utilities==0.15.3
+networkx==3.7
+pydot==4.0.1
+annotated-types==0.8.0
+pydantic_core==2.50.5
+typing-inspection==0.4.5
+
+# Core Baseline Scientific & GBDT Stack (verified intact)
+numpy==2.5.3
+scipy==1.18.1
+pandas==3.0.5
+scikit-learn==1.10.0
+xgboost==3.4.1
+lightgbm==4.7.0
+catboost==1.2.10
+optuna==5.1.0
+imbalanced-learn==0.14.2
+iterative-stratification==0.1.9
+shap==0.54.1
+pytest==8.4.2

@@ -1,0 +1,191 @@
+{
+  "selected_phys_from_train600": [
+    "optical_basicity",
+    "ratio_SiO2_Al2O3_mol",
+    "non_las_oxides_mol",
+    "nbo_t",
+    "delta_T"
+  ],
+  "tabpfn_ablations": [
+    {
+      "config": "wt_norm_31_regime_drop0",
+      "fe_mode": "wt_norm_31_regime",
+      "ht_dropout_p": 0.0,
+      "n_estimators": 4,
+      "internal_score": 0.8125108224200306,
+      "score_breakdown": {
+        "cv5_comp": 0.9476776991044824,
+        "gcv5_comp": 0.881123536218689,
+        "htm_comp": 0.40495164145381013,
+        "internal_score": 0.8125108224200306
+      },
+      "elapsed_sec": 134.62
+    },
+    {
+      "config": "wt_norm_31_regime_drop20",
+      "fe_mode": "wt_norm_31_regime",
+      "ht_dropout_p": 0.2,
+      "n_estimators": 4,
+      "internal_score": 0.8922385404498872,
+      "score_breakdown": {
+        "cv5_comp": 0.9480233147742667,
+        "gcv5_comp": 0.8712181640956794,
+        "htm_comp": 0.8227097445095434,
+        "internal_score": 0.8922385404498872
+      },
+      "elapsed_sec": 123.86
+    },
+    {
+      "config": "wt_norm_31_minphys_drop0",
+      "fe_mode": "wt_norm_31_minphys",
+      "ht_dropout_p": 0.0,
+      "n_estimators": 4,
+      "internal_score": 0.8186392300347131,
+      "score_breakdown": {
+        "cv5_comp": 0.9405850891109402,
+        "gcv5_comp": 0.8880702865389019,
+        "htm_comp": 0.43588539887388134,
+        "internal_score": 0.8186392300347131
+      },
+      "elapsed_sec": 121.14
+    },
+    {
+      "config": "wt_norm_31_minphys_drop20",
+      "fe_mode": "wt_norm_31_minphys",
+      "ht_dropout_p": 0.2,
+      "n_estimators": 4,
+      "internal_score": 0.8972245099420584,
+      "score_breakdown": {
+        "cv5_comp": 0.9455196565714512,
+        "gcv5_comp": 0.881372018027244,
+        "htm_comp": 0.8323392005129018,
+        "internal_score": 0.8972245099420584
+      },
+      "elapsed_sec": 134.89
+    }
+  ],
+  "tabicl_mo_ablations": [
+    {
+      "fe_mode": "wt_norm_31_regime",
+      "ht_dropout_p": 0.2,
+      "internal_score": 0.8972494562253304,
+      "score_breakdown": {
+        "cv5_comp": 0.9512534863729055,
+        "gcv5_comp": 0.8759883805669514,
+        "htm_comp": 0.8317635472469374,
+        "internal_score": 0.8972494562253304
+      },
+      "elapsed_sec": 156.09
+    },
+    {
+      "fe_mode": "wt_norm_31_minphys",
+      "ht_dropout_p": 0.2,
+      "internal_score": 0.9034793858808736,
+      "score_breakdown": {
+        "cv5_comp": 0.9489738277805043,
+        "gcv5_comp": 0.8947265665551752,
+        "htm_comp": 0.829996140733009,
+        "internal_score": 0.9034793858808736
+      },
+      "elapsed_sec": 164.34
+    }
+  ],
+  "candidate_internal_ranking": [
+    {
+      "model": "B1_TabPFN_v2",
+      "family": "Foundation-ICL",
+      "description": "TabPFN v2 (wt_norm_31_minphys, ht_drop=0.2, n_est=auto)",
+      "internal_score": 0.8921747639513135,
+      "score_breakdown": {
+        "cv5_comp": 0.9427095561338448,
+        "gcv5_comp": 0.8791019292632778,
+        "htm_comp": 0.8172508489623213,
+        "internal_score": 0.8921747639513135
+      }
+    },
+    {
+      "model": "B2_TabICL_v2_MO",
+      "family": "Foundation-ICL",
+      "description": "TabICL v2 MultiOutput (wt_norm_31_minphys, ht_drop=0.20, kv_cache=True)",
+      "internal_score": 0.9034793858808736,
+      "score_breakdown": {
+        "cv5_comp": 0.9489738277805043,
+        "gcv5_comp": 0.8947265665551752,
+        "htm_comp": 0.829996140733009,
+        "internal_score": 0.9034793858808736
+      }
+    },
+    {
+      "model": "B2_TabICL_v2_LP23",
+      "family": "Foundation-ICL-LP",
+      "description": "TabICL v2 23-Class LP Hybrid (wt_norm_31_minphys, ht_drop=0.20)",
+      "internal_score": 0.9087082213933221,
+      "score_breakdown": {
+        "cv5_comp": 0.9530086407034196,
+        "gcv5_comp": 0.8961549371801207,
+        "htm_comp": 0.8452139511995294,
+        "internal_score": 0.9087082213933221
+      }
+    },
+    {
+      "model": "B3_RealMLP_TD",
+      "family": "DeepTabular",
+      "description": "pytabkit RealMLP-TD (wt_norm_31_minphys, ht_drop=0.20, RareClassGuarded)",
+      "internal_score": 0.8442507125142567,
+      "score_breakdown": {
+        "cv5_comp": 0.9009950158022262,
+        "gcv5_comp": 0.8319588294791933,
+        "htm_comp": 0.7553458720084438,
+        "internal_score": 0.8442507125142567
+      }
+    },
+    {
+      "model": "B4_TabM_D",
+      "family": "DeepTabular",
+      "description": "pytabkit TabM-D (wt_norm_31_minphys, ht_drop=0.20, cross_entropy val, RareClassGuarded)",
+      "internal_score": 0.7735336187050849,
+      "score_breakdown": {
+        "cv5_comp": 0.8343162257978558,
+        "gcv5_comp": 0.7721205396220967,
+        "htm_comp": 0.654794562685519,
+        "internal_score": 0.7735336187050849
+      }
+    },
+    {
+      "model": "B5_ExtraTrees_v2",
+      "family": "Regularized-Tree",
+      "description": "ExtraTrees-300 (wt_norm_31_minphys, ht_drop=0.20, comp_weight=0.5)",
+      "internal_score": 0.8809079227183979,
+      "score_breakdown": {
+        "cv5_comp": 0.949352880675221,
+        "gcv5_comp": 0.8933550995242467,
+        "htm_comp": 0.719123653193054,
+        "internal_score": 0.8809079227183979
+      }
+    },
+    {
+      "model": "B6_CatBoost_v2",
+      "family": "GBDT",
+      "description": "CatBoost-400 (wt_norm_31_minphys, ht_drop=0.20, comp_weight=0.5)",
+      "internal_score": 0.8861619406854563,
+      "score_breakdown": {
+        "cv5_comp": 0.9376856842874168,
+        "gcv5_comp": 0.8817069092885577,
+        "htm_comp": 0.7920245162753318,
+        "internal_score": 0.8861619406854563
+      }
+    },
+    {
+      "model": "B7_LightGBM_v2",
+      "family": "GBDT",
+      "description": "LightGBM-300 (wt_norm_31_minphys, ht_drop=0.20, comp_weight=0.5)",
+      "internal_score": 0.8670333931182509,
+      "score_breakdown": {
+        "cv5_comp": 0.9167771227601728,
+        "gcv5_comp": 0.8584348207480745,
+        "htm_comp": 0.7847430785747592,
+        "internal_score": 0.8670333931182509
+      }
+    }
+  ]
+}

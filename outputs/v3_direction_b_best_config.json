@@ -1,0 +1,446 @@
+{
+  "winning_model": "B2_TabICL_v3_LP23",
+  "winning_internal_score": 0.9168340665725389,
+  "score_breakdown": {
+    "cv5_comp": 0.9570540490821556,
+    "gcv5_comp": 0.9110810750895291,
+    "htm_comp": 0.8479000845193247,
+    "internal_score": 0.9168340665725389
+  },
+  "selected_phys": [
+    "ratio_alkali_Al2O3_mol",
+    "ratio_Li2O_alkali_mol"
+  ],
+  "selected_componly_phys": [
+    "ratio_alkali_Al2O3_mol",
+    "ratio_Li2O_alkali_mol"
+  ],
+  "active_models": [
+    "B5_ExtraTrees_v3",
+    "B6_CatBoost_v3",
+    "B7_LightGBM_v3",
+    "B8_XGBoost_v3",
+    "B1_TabPFN_v3",
+    "B2_TabICL_v3_MO",
+    "B2_TabICL_v3_LP23"
+  ],
+  "retired_models": [
+    "B3_RealMLP_TD_v3",
+    "B4_TabM_D_v3"
+  ],
+  "model_configs": {
+    "B3_RealMLP_TD_v3": {
+      "fe_mode": "wt_norm_31_v3phys",
+      "ht_dropout_p": 0.15,
+      "n_bag": 3,
+      "n_epochs": 64
+    },
+    "B4_TabM_D_v3": {
+      "fe_mode": "wt_norm_31_v3phys",
+      "ht_dropout_p": 0.15,
+      "n_bag": 3,
+      "n_epochs": 128
+    },
+    "B5_ExtraTrees_v3": {
+      "fe_mode": "wt_norm_31_v3phys",
+      "p_drop": 0.15,
+      "copy_weight": 0.5,
+      "comp_weight_alpha": 0.25,
+      "w_comp": 0.55
+    },
+    "B6_CatBoost_v3": {
+      "fe_mode": "wt_norm_31_v3phys",
+      "p_drop": 0.15,
+      "copy_weight": 0.5,
+      "comp_weight_alpha": 0.5,
+      "w_comp": 0.7
+    },
+    "B7_LightGBM_v3": {
+      "fe_mode": "wt_norm_31_v3phys",
+      "p_drop": 0.2,
+      "copy_weight": 0.5,
+      "comp_weight_alpha": 0.5,
+      "w_comp": 0.4
+    },
+    "B8_XGBoost_v3": {
+      "fe_mode": "wt_norm_31_v3phys",
+      "p_drop": 0.15,
+      "copy_weight": 0.5,
+      "comp_weight_alpha": 0.25,
+      "w_comp": 0.7
+    },
+    "B1_TabPFN_v3": {
+      "fe_mode": "wt_norm_31_minphys_r2",
+      "ht_dropout_p": 0.2,
+      "w_comp": 0.55,
+      "n_estimators": "auto"
+    },
+    "B2_TabICL_v3_MO": {
+      "fe_mode": "wt_norm_31_minphys_r2",
+      "ht_dropout_p": 0.2,
+      "w_comp": 0.0,
+      "n_estimators": 8,
+      "kv_cache": true
+    },
+    "B2_TabICL_v3_LP23": {
+      "fe_mode": "wt_norm_31_minphys_r2",
+      "ht_dropout_p": 0.2,
+      "lam": 0.65,
+      "n_estimators": 8,
+      "w_comp": 0.0
+    }
+  },
+  "internal_ranking": [
+    {
+      "model": "B2_TabICL_v3_LP23",
+      "family": "Foundation-ICL-LP",
+      "description": "TabICL v3 LP23 (RegimeRouted, wt_norm_31_minphys_r2, ht_drop=0.20, lam=0.65, n=8, w_comp=0.00)",
+      "status": "active",
+      "internal_score": 0.9168340665725389,
+      "score_breakdown": {
+        "cv5_comp": 0.9570540490821556,
+        "gcv5_comp": 0.9110810750895291,
+        "htm_comp": 0.8479000845193247,
+        "internal_score": 0.9168340665725389
+      }
+    },
+    {
+      "model": "B2_TabICL_v3_MO",
+      "family": "Foundation-ICL",
+      "description": "TabICL v3 MO (RegimeRouted, wt_norm_31_minphys_r2, ht_drop=0.20, w_comp=0.00)",
+      "status": "active",
+      "internal_score": 0.9069222043605792,
+      "score_breakdown": {
+        "cv5_comp": 0.9522728559376408,
+        "gcv5_comp": 0.8904982123015341,
+        "htm_comp": 0.849068885324546,
+        "internal_score": 0.9069222043605792
+      }
+    },
+    {
+      "model": "B1_TabPFN_v3",
+      "family": "Foundation-ICL",
+      "description": "TabPFN v3 (RegimeRouted, wt_norm_31_minphys_r2, ht_drop=0.20, w_comp=0.55, n_est=auto)",
+      "status": "active",
+      "internal_score": 0.9003153799874304,
+      "score_breakdown": {
+        "cv5_comp": 0.9452291637727536,
+        "gcv5_comp": 0.8847027853419841,
+        "htm_comp": 0.8417130017076764,
+        "internal_score": 0.9003153799874304
+      }
+    },
+    {
+      "model": "B5_ExtraTrees_v3",
+      "family": "Regularized-Tree",
+      "description": "EXTRATREES V3 (RegimeRouted + v3phys, drop=0.15, alpha=0.25, w_comp=0.55)",
+      "status": "active",
+      "internal_score": 0.8988545224559877,
+      "score_breakdown": {
+        "cv5_comp": 0.9475456659411028,
+        "gcv5_comp": 0.8855715670973003,
+        "htm_comp": 0.8280381462031323,
+        "internal_score": 0.8988545224559877
+      }
+    },
+    {
+      "model": "B6_CatBoost_v3",
+      "family": "GBDT",
+      "description": "CATBOOST V3 (RegimeRouted + v3phys, drop=0.15, alpha=0.50, w_comp=0.70)",
+      "status": "active",
+      "internal_score": 0.8955598883538812,
+      "score_breakdown": {
+        "cv5_comp": 0.9392906438755265,
+        "gcv5_comp": 0.8848299072462651,
+        "htm_comp": 0.8295583395258227,
+        "internal_score": 0.8955598883538812
+      }
+    },
+    {
+      "model": "B8_XGBoost_v3",
+      "family": "GBDT",
+      "description": "XGBOOST V3 (RegimeRouted + v3phys, drop=0.15, alpha=0.25, w_comp=0.70)",
+      "status": "active",
+      "internal_score": 0.8687760359583667,
+      "score_breakdown": {
+        "cv5_comp": 0.920069412753979,
+        "gcv5_comp": 0.8507766697073218,
+        "htm_comp": 0.8021880148692317,
+        "internal_score": 0.8687760359583667
+      }
+    },
+    {
+      "model": "B7_LightGBM_v3",
+      "family": "GBDT",
+      "description": "LIGHTGBM V3 (RegimeRouted + v3phys, drop=0.20, alpha=0.50, w_comp=0.40)",
+      "status": "active",
+      "internal_score": 0.8659429379506557,
+      "score_breakdown": {
+        "cv5_comp": 0.9228996124655866,
+        "gcv5_comp": 0.8390224081654818,
+        "htm_comp": 0.8058706484911413,
+        "internal_score": 0.8659429379506557
+      }
+    },
+    {
+      "model": "B3_RealMLP_TD_v3",
+      "family": "DeepTabular",
+      "description": "RealMLP-TD V3 (RegimeRouted + Quantile/Std + n_bag=3 + RareClassGuard, ht_drop=0.15)",
+      "status": "retired",
+      "internal_score": 0.7934534965089775,
+      "score_breakdown": {
+        "cv5_comp": 0.8705940934208154,
+        "gcv5_comp": 0.7479188675175135,
+        "htm_comp": 0.7302415606682293,
+        "internal_score": 0.7934534965089775
+      }
+    },
+    {
+      "model": "B4_TabM_D_v3",
+      "family": "DeepTabular",
+      "description": "TabM-D V3 (RegimeRouted + Quantile/Std + n_bag=3 + RareClassGuard, ht_drop=0.15)",
+      "status": "retired",
+      "internal_score": 0.7636822056987581,
+      "score_breakdown": {
+        "cv5_comp": 0.8206359472587197,
+        "gcv5_comp": 0.7841668457960358,
+        "htm_comp": 0.6088054423842791,
+        "internal_score": 0.7636822056987581
+      }
+    }
+  ],
+  "internal_metrics": {
+    "train_cv5": {
+      "n_samples": 600,
+      "subset_accuracy": 0.9216666666666666,
+      "hamming_loss": 0.00782051282051282,
+      "micro_f1": 0.9579020013802623,
+      "macro_f1": 0.956206096784049,
+      "macro_f1_present": 0.956206096784049,
+      "samples_f1": 0.951484126984127,
+      "weighted_f1": 0.9575857819512208,
+      "per_class_f1": {
+        "β-quartz s.s.": 0.9328859060402684,
+        "β-spodumene": 0.9418960244648318,
+        "Li2Si2O5(LD)": 0.986784140969163,
+        "Petalite": 0.9807692307692307,
+        "Li2SiO3(LM)": 0.9724770642201835,
+        "Keatite": 0.8181818181818182,
+        "LiAlSi3O8": 0.9090909090909091,
+        "LiAlSi2O6": 0.9230769230769231,
+        "KMK": 1.0,
+        "Cristobalite": 1.0,
+        "Li4SiO4": 0.9655172413793104,
+        "Mullite": 1.0,
+        "Tridymite": 1.0
+      },
+      "per_class_support": {
+        "β-quartz s.s.": 145,
+        "β-spodumene": 165,
+        "Li2Si2O5(LD)": 113,
+        "Petalite": 52,
+        "Li2SiO3(LM)": 109,
+        "Keatite": 24,
+        "LiAlSi3O8": 6,
+        "LiAlSi2O6": 6,
+        "KMK": 4,
+        "Cristobalite": 17,
+        "Li4SiO4": 14,
+        "Mullite": 38,
+        "Tridymite": 30
+      },
+      "micro_pr_auc": 0.9871074679633525,
+      "macro_pr_auc": 0.9651681250472551,
+      "macro_pr_auc_present": 0.9651681250472551,
+      "per_class_pr_auc": {
+        "β-quartz s.s.": 0.977026813465779,
+        "β-spodumene": 0.9797682911798792,
+        "Li2Si2O5(LD)": 0.9983468543328476,
+        "Petalite": 0.9992877492877493,
+        "Li2SiO3(LM)": 0.9818972261650302,
+        "Keatite": 0.9369409422652831,
+        "LiAlSi3O8": 0.8560606060606061,
+        "LiAlSi2O6": 0.8178571428571427,
+        "KMK": 1.0,
+        "Cristobalite": 1.0,
+        "Li4SiO4": 0.9999999999999998,
+        "Mullite": 0.9999999999999998,
+        "Tridymite": 0.9999999999999999
+      }
+    },
+    "train_group_cv5": {
+      "n_samples": 600,
+      "subset_accuracy": 0.8766666666666667,
+      "hamming_loss": 0.012692307692307692,
+      "micro_f1": 0.9318651066758431,
+      "macro_f1": 0.8902970435032149,
+      "macro_f1_present": 0.8902970435032149,
+      "samples_f1": 0.9361984126984126,
+      "weighted_f1": 0.924527085847944,
+      "per_class_f1": {
+        "β-quartz s.s.": 0.9559322033898305,
+        "β-spodumene": 0.96,
+        "Li2Si2O5(LD)": 0.9377593360995851,
+        "Petalite": 0.9454545454545454,
+        "Li2SiO3(LM)": 0.8959276018099548,
+        "Keatite": 0.24242424242424243,
+        "LiAlSi3O8": 0.9090909090909091,
+        "LiAlSi2O6": 0.7272727272727273,
+        "KMK": 1.0,
+        "Cristobalite": 1.0,
+        "Li4SiO4": 1.0,
+        "Mullite": 1.0,
+        "Tridymite": 1.0
+      },
+      "per_class_support": {
+        "β-quartz s.s.": 145,
+        "β-spodumene": 165,
+        "Li2Si2O5(LD)": 113,
+        "Petalite": 52,
+        "Li2SiO3(LM)": 109,
+        "Keatite": 24,
+        "LiAlSi3O8": 6,
+        "LiAlSi2O6": 6,
+        "KMK": 4,
+        "Cristobalite": 17,
+        "Li4SiO4": 14,
+        "Mullite": 38,
+        "Tridymite": 30
+      },
+      "micro_pr_auc": 0.9629454172962095,
+      "macro_pr_auc": 0.9034777679159285,
+      "macro_pr_auc_present": 0.9034777679159285,
+      "per_class_pr_auc": {
+        "β-quartz s.s.": 0.9899642042085872,
+        "β-spodumene": 0.9853426136401233,
+        "Li2Si2O5(LD)": 0.9228413195495162,
+        "Petalite": 0.9276772803382854,
+        "Li2SiO3(LM)": 0.946477913992514,
+        "Keatite": 0.31219336546375753,
+        "LiAlSi3O8": 0.8428571428571427,
+        "LiAlSi2O6": 0.8178571428571427,
+        "KMK": 1.0,
+        "Cristobalite": 1.0,
+        "Li4SiO4": 0.9999999999999998,
+        "Mullite": 0.9999999999999998,
+        "Tridymite": 0.9999999999999999
+      }
+    },
+    "ht_masked_a354": {
+      "n_samples": 354,
+      "subset_accuracy": 0.6779661016949152,
+      "hamming_loss": 0.033246414602346806,
+      "micro_f1": 0.8459214501510574,
+      "macro_f1": 0.5883775746144869,
+      "macro_f1_present": 0.8498787188875921,
+      "samples_f1": 0.8134651600753297,
+      "weighted_f1": 0.8475287792536015,
+      "per_class_f1": {
+        "β-quartz s.s.": 0.8653846153846154,
+        "β-spodumene": 0.7857142857142857,
+        "Li2Si2O5(LD)": 0.9308755760368663,
+        "Petalite": 0.9811320754716981,
+        "Li2SiO3(LM)": 0.5964912280701754,
+        "Keatite": 0.8,
+        "LiAlSi3O8": 0.9090909090909091,
+        "LiAlSi2O6": 0.9230769230769231,
+        "KMK": 0.8571428571428571,
+        "Cristobalite": 0.0,
+        "Li4SiO4": 0.0,
+        "Mullite": 0.0,
+        "Tridymite": 0.0
+      },
+      "per_class_support": {
+        "β-quartz s.s.": 145,
+        "β-spodumene": 91,
+        "Li2Si2O5(LD)": 101,
+        "Petalite": 52,
+        "Li2SiO3(LM)": 48,
+        "Keatite": 24,
+        "LiAlSi3O8": 6,
+        "LiAlSi2O6": 6,
+        "KMK": 4,
+        "Cristobalite": 0,
+        "Li4SiO4": 0,
+        "Mullite": 0,
+        "Tridymite": 0
+      },
+      "micro_pr_auc": 0.8957258806839683,
+      "macro_pr_auc": 0.6037659039224426,
+      "macro_pr_auc_present": 0.8721063056657503,
+      "per_class_pr_auc": {
+        "β-quartz s.s.": 0.8560377647274114,
+        "β-spodumene": 0.8592019282917114,
+        "Li2Si2O5(LD)": 0.9447017271940986,
+        "Petalite": 0.9985754985754985,
+        "Li2SiO3(LM)": 0.599390641609005,
+        "Keatite": 0.9164460159908528,
+        "LiAlSi3O8": 0.8511904761904762,
+        "LiAlSi2O6": 0.8734126984126983,
+        "KMK": 0.95,
+        "Cristobalite": 0.0,
+        "Li4SiO4": 0.0,
+        "Mullite": 0.0,
+        "Tridymite": 0.0
+      }
+    },
+    "ht_masked_600": {
+      "n_samples": 600,
+      "subset_accuracy": 0.8066666666666666,
+      "hamming_loss": 0.02,
+      "micro_f1": 0.8950201884253028,
+      "macro_f1": 0.9171793387614353,
+      "macro_f1_present": 0.9171793387614353,
+      "samples_f1": 0.887722222222222,
+      "weighted_f1": 0.895723756292134,
+      "per_class_f1": {
+        "β-quartz s.s.": 0.8653846153846154,
+        "β-spodumene": 0.8825396825396825,
+        "Li2Si2O5(LD)": 0.9377593360995851,
+        "Petalite": 0.9811320754716981,
+        "Li2SiO3(LM)": 0.8016877637130801,
+        "Keatite": 0.8,
+        "LiAlSi3O8": 0.9090909090909091,
+        "LiAlSi2O6": 0.9230769230769231,
+        "KMK": 0.8571428571428571,
+        "Cristobalite": 1.0,
+        "Li4SiO4": 0.9655172413793104,
+        "Mullite": 1.0,
+        "Tridymite": 1.0
+      },
+      "per_class_support": {
+        "β-quartz s.s.": 145,
+        "β-spodumene": 165,
+        "Li2Si2O5(LD)": 113,
+        "Petalite": 52,
+        "Li2SiO3(LM)": 109,
+        "Keatite": 24,
+        "LiAlSi3O8": 6,
+        "LiAlSi2O6": 6,
+        "KMK": 4,
+        "Cristobalite": 17,
+        "Li4SiO4": 14,
+        "Mullite": 38,
+        "Tridymite": 30
+      },
+      "micro_pr_auc": 0.9489114267626015,
+      "macro_pr_auc": 0.9415502781575652,
+      "macro_pr_auc_present": 0.9415502781575652,
+      "per_class_pr_auc": {
+        "β-quartz s.s.": 0.8560377647274114,
+        "β-spodumene": 0.9446206094216838,
+        "Li2Si2O5(LD)": 0.9540403450871326,
+        "Petalite": 0.9985754985754985,
+        "Li2SiO3(LM)": 0.8958302076425945,
+        "Keatite": 0.9164460159908528,
+        "LiAlSi3O8": 0.8511904761904762,
+        "LiAlSi2O6": 0.8734126984126983,
+        "KMK": 0.95,
+        "Cristobalite": 1.0,
+        "Li4SiO4": 0.9999999999999998,
+        "Mullite": 0.9999999999999998,
+        "Tridymite": 0.9999999999999999
+      }
+    }
+  }
+}
